@@ -2,5 +2,5 @@ Tujuan belajar
 - memahami vcs 
 - lancar mengunakan Github
 - dan belajar apa itu Git
-- setelah memahami mencoba di praktekkan
 - untuk menyimpan kode kodingan saya
+- mencari repo yang menarik
