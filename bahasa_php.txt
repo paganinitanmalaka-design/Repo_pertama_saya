@@ -1,0 +1,4 @@
+Rencana belajar bahasa pemograman php
+- mamahami tipe data
+- variabel
+- if else
