@@ -1,0 +1,4 @@
+Tujuan belajar 
+- memahami vcs 
+- lancar mengunakan Github
+- dan belajar apa itu Git
