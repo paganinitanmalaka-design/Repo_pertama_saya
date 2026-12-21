@@ -4,4 +4,5 @@ Rencana belajar bahasa pemograman php
 - if else
 - for while
 - frmework php
--pyton
+- pyton
+- java scrip
